@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "playerImg": "https://i.ibb.co.com/5x8Tg7t1/shakib-al-hassan.webp",
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playRole": "All-rounder",
+    "rating": 9.5,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm orthodox",
+    "bplPrice": 80000
+  },
+  {
+    "id": 2,
+    "playerImg": "https://i.ibb.co.com/Fq05Yy97/babar.png",
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playRole": "Batsman",
+    "rating": 9.3,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "None",
+    "bplPrice": 75000
+  },
+  {
+    "id": 3,
+    "playerImg": "https://i.ibb.co.com/G47nJXLZ/Australia.webp",
+    "playerName": "David Warner",
+    "playerCountry": "Australia",
+    "playRole": "Batsman",
+    "rating": 9.0,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm leg break",
+    "bplPrice": 70000
+  },
+  {
+    "id": 4,
+    "playerImg": "https://i.ibb.co.com/mrsxTwtM/65748.webp",
+    "playerName": "Rashid Khan",
+    "playerCountry": "Afghanistan",
+    "playRole": "Bowler",
+    "rating": 9.6,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm leg break",
+    "bplPrice": 85000
+  },
+  {
+    "id": 5,
+    "playerImg": "https://i.ibb.co.com/QFNnwvW6/182.avif",
+    "playerName": "Jos Buttler",
+    "playerCountry": "England",
+    "playRole": "Wicketkeeper-Batsman",
+    "rating": 9.2,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "None",
+    "bplPrice": 78000
+  },
+  {
+    "id": 6,
+    "playerImg": "https://i.ibb.co.com/k2HLNM2g/squad-profile-0000-media-46952111-46694038-compressed-b6f5bb12ad.png",
+    "playerName": "Kieron Pollard",
+    "playerCountry": "West Indies",
+    "playRole": "All-rounder",
+    "rating": 8.9,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium-fast",
+    "bplPrice": 72000
+  },
+  {
+    "id": 7,
+    "playerImg": "https://i.ibb.co.com/XxN6mJDt/3993.webp",
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playRole": "Batsman",
+    "rating": 9.7,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "bplPrice": 90000
+  },
+  {
+    "id": 8,
+    "playerImg": "https://i.ibb.co.com/1JrzX8jS/1154.png",
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playRole": "All-rounder",
+    "rating": 9.4,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "bplPrice": 88000
+  },
+  {
+    "id": 9,
+    "playerImg": "https://i.ibb.co.com/vxCg0c1P/image-45-700x700.jpg",
+    "playerName": "Faf du Plessis",
+    "playerCountry": "South Africa",
+    "playRole": "Batsman",
+    "rating": 8.8,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm leg break",
+    "bplPrice": 68000
+  },
+  {
+    "id": 10,
+    "playerImg": "https://i.ibb.co.com/KzVy9FQx/562-camedia.png",
+    "playerName": "Lasith Malinga",
+    "playerCountry": "Sri Lanka",
+    "playRole": "Bowler",
+    "rating": 9.1,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "bplPrice": 77000
+  },
+  {
+    "id": 11,
+    "playerImg": "https://i.ibb.co.com/FbWVccLn/141.avif",
+    "playerName": "Andre Russell",
+    "playerCountry": "West Indies",
+    "playRole": "All-rounder",
+    "rating": 9.6,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "bplPrice": 87000
+  },
+  {
+    "id": 12,
+    "playerImg": "https://i.ibb.co.com/TDRvNkkf/19.avif",
+    "playerName": "KL Rahul",
+    "playerCountry": "India",
+    "playRole": "Wicketkeeper-Batsman",
+    "rating": 9.0,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "None",
+    "bplPrice": 76000
+  }
+]
